@@ -12,7 +12,7 @@ def multiply(a: int, b: int) -> int:
     Args:
         a (int): The first integer.
         b (int): The second integer.
-
+        
     Returns:
         int: The product of a and b.
     """
