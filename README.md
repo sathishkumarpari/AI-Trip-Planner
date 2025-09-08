@@ -31,6 +31,7 @@ print(shutil.which("uv"))```
 ```C:\Users\sathish\AI_Trip_Planner\env\Scripts\activate.bat```
 
 
+
 ```
 streamlit run streamlit_app.py
 ```
